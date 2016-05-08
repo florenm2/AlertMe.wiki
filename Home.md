@@ -1,5 +1,16 @@
-Welcome to the AlertMe wiki!
+#AlertMe
+###Simple home hacks
+
+
+AlertMe is a system to monitor a home and warn the homeowner if their home is too cold, meaning a pipe may have broke.
+
+
+AlertMe uses an Arduino and a temperature sensor to determine the temperature and send a text to the homeowner through a Motorola c168i.
+
+**Inspiration**
+
 
 My uncle recently emailed me about an issue he has been having. He has a lake house in northern Minnesota and only resides there in the summer. For 9 months of the year the house is vacant and during this period the temperature outside drops to exceptionally low conditions. He is not present to check on the house so he has a device that continuously takes the temperature of the basement. If this detects that the basement is too cold, it most likely means that a pipe is broken and action needs to be taken. The device is connected to a landline that immediately calls his cell phone. Keeping this landline year-round for this sole purpose has become too expensive to continue.
+
 
 I've set out to create a low-cost alternative to this system. Using an Arduino and a temperature sensor, I made a system that will react when the temperature drops below a threshold. The difficult task was be creating a way for this system to communicate with the outside world, as there is no Internet in the house. I found a way to send a text through a phone when the temperature gets too cold.
