@@ -40,3 +40,5 @@ My roommate recently went on an Engineers Without Borders trip to Ecuador. While
 If my uncle wants me to continue development on this project, I have a few ideas to try. First of all, sserial2mobile is an Arduino library that may simplify or change possibilities of my code: [sserial2mobile](https://code.google.com/archive/p/sserial2mobile/). 
 
 Secondly, I would consider using a newer phone and using a Bluetooth connection between the Arduino and the phone. This may make it easier to add multiple temperature sensors throughout the house, as they would not need to be directly connected to the phone. However, this may be slightly more pricey.
+
+Something I want to keep in mind in any future projects is that I was fortunate to work with an At&t and a TMobile phone, because they use GSM, Global System for Mobile Communications. It is the type of radio system used in the phone and many other major carriers use CDMA, or Code Division Multiple Access. It is much easier to develop for GSM and to switch between phones, which is useful in a setup like this. 
