@@ -4,6 +4,7 @@
 ##Bill of Materials
 
 * Arduino Uno
+* TMP36 Temperature Sensor
 * Motorola c168i along with charger
 * SIM Card (Traditional size, which is slightly larger than the SIM cards phones use today)
 * Breadboard
@@ -13,6 +14,8 @@
 
 
 **Arduino Uno** - This is the microcontroller that is programmed to interpret information from the temperature sensor and signal the phone to send a text if the temperature is too low. 
+
+**TMP36 Temperature Sensor** - A simple temperature sensor that returns analog voltage readings according to the temperature. This voltage is converted to fahrenheit values in the code. 
 
 **Motorola c168i along with charger** - The phone that sends the texts. It is connected to the Arduino through the 2.5mm headphone jack on the top of the phone. Through serial communications, it receives commands from the Arduino. The charger is important to keep the phone plugged in at all times, letting it last a very long time in the lake house.
 
@@ -28,7 +31,6 @@ Source: https://robrobinette.com/images/Audio/TRS_Pinout.jpg
 
 
 ###Materials used in development but not the final project
-
 
 
 
