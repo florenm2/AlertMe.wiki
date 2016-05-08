@@ -35,7 +35,7 @@ My roommate recently went on an Engineers Without Borders trip to Ecuador. While
 
 
 
-#Future Alterations
+##Future Alterations
 
 If my uncle wants me to continue development on this project, I have a few ideas to try. First of all, sserial2mobile is an Arduino library that may simplify or change possibilities of my code: [sserial2mobile](https://code.google.com/archive/p/sserial2mobile/). 
 
