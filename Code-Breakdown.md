@@ -1,4 +1,4 @@
-The code for this project, which can be found on the main branch of this wiki in the file _AlertMe.ino_, is fairly simple to understand and customize. 
+The code for this project, which can be found on the master branch in the file _AlertMe.ino_, is fairly simple to understand and customize. 
 
 
 
