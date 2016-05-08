@@ -37,7 +37,7 @@ My roommate recently went on an Engineers Without Borders trip to Ecuador. While
 
 ##Future Alterations
 
-If my uncle wants me to continue development on this project, I have a few ideas to try. First of all, sserial2mobile is an Arduino library that may simplify or change possibilities of my code: [sserial2mobile](https://code.google.com/archive/p/sserial2mobile/). 
+When I continue development on this project, I have a few ideas to try. First of all, sserial2mobile is an Arduino library that may simplify or change possibilities of my code: [sserial2mobile](https://code.google.com/archive/p/sserial2mobile/). 
 
 Secondly, I would consider using a newer phone and using a Bluetooth connection between the Arduino and the phone. This may make it easier to add multiple temperature sensors throughout the house, as they would not need to be directly connected to the phone. However, this may be slightly more pricey.
 
