@@ -3,13 +3,19 @@
 #AlertMe
 
 
+_A simple and affordable watchdog for your house._
+
 Mary Floren, May 8, 2016
 
 
-AlertMe is a system to monitor a home and warn the homeowner if their home is too cold, meaning a pipe may have broke.
 
 
-AlertMe uses an Arduino and a temperature sensor to determine the temperature and send a text to the homeowner through a Motorola c168i.
+
+
+
+#Overview
+
+AlertMe is a system to monitor a home and warn the homeowner if their home is too cold, meaning a pipe may have broke or something needs repairing. A TMP36 temperature sensor is connected to an Arduino and the Arduino interprets readings from this sensor. If the temperature drops below a certain threshold, commands are sent to the Motorola c168i to text the homeowner's phone that there is an issue. 
 
 
 
