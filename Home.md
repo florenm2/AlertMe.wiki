@@ -9,6 +9,9 @@ AlertMe is a system to monitor a home and warn the homeowner if their home is to
 
 AlertMe uses an Arduino and a temperature sensor to determine the temperature and send a text to the homeowner through a Motorola c168i.
 
+[The video demo of this project is located here.](https://youtu.be/qNPbbdj5ZcM)
+
+
 **Inspiration**
 
 
