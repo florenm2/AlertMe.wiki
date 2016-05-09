@@ -1,3 +1,5 @@
+#Code
+
 The code for this project, which can be found on the master branch in the file _AlertMe.ino_, is fairly simple to understand and customize. 
 
 
@@ -86,9 +88,11 @@ When this is completed, there is a delay of a minute to save the user from getti
 
 Code I referenced is included in the _Sources_ folder of the master branch.
 
+***
 
+#Circuitry
 
-The circuitry is very basic. I have a temperature sensor connected to the Arduino to be serial read via an analog pin. The headset pin that plugs into the phone is connected to digital output pins 2 and 3. 
+The circuitry is very basic. I have a temperature sensor connected to the Arduino to be read via an analog pin. The headset pin that plugs into the phone is connected to digital pins 2 and 3. 
 
 My diagram:
 ![http://i65.tinypic.com/2chkzyg.png](http://i65.tinypic.com/2chkzyg.png)
