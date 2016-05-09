@@ -5,7 +5,7 @@ The code for this project, which can be found on the master branch in the file _
 
 
 
-It begins by establishing serial communication in digital ports 3 and 2. Port 3 is rx, or the receiver, and port 2 is tx, or the transmitter of data. Analog pin 0 is established as the pin to read the temperature sensor values. Pin 13 is set as an output for the LED on the Arduino to light up as a way to check that the code is working. The baud rate is set to 4,800 because that is the maximum baud rate the serial communication to the Motorola c168i can handle.
+It begins by establishing serial communication in digital ports 3 and 2. Port 3 is the rx connection, or the receiver, and port 2 is the tx connection, or the transmitter of data. Analog pin 0 is established as the pin to read the temperature sensor values. Pin 13 is set as an output for the LED on the Arduino to light up as a way to check that the code is working. The baud rate is set to 4,800 because that is the maximum baud rate the serial communication to the Motorola c168i can handle.
 
      SoftwareSerial mySerial(3, 2); // RX, TX pins
      const int tempPin = 0;
