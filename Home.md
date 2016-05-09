@@ -13,7 +13,7 @@ AlertMe uses an Arduino and a temperature sensor to determine the temperature an
 
 
 
-**Inspiration**
+#Inspiration of AlertMe
 
 
 My uncle recently emailed me about an issue he has been having. He has a lake house in northern Minnesota and only resides there in the summer. For 9 months of the year the house is vacant and during this period the temperature outside drops to exceptionally low conditions. He is not present to check on the house so he has a device that continuously takes the temperature of the basement. If this detects that the basement is too cold, it most likely means that a pipe is broken and action needs to be taken. The device is connected to a landline that immediately calls his cell phone. Keeping this landline year-round for this sole purpose has become too expensive to continue.
